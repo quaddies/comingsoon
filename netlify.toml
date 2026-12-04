@@ -1,0 +1,3 @@
+[build]
+  command = "python3 -m zipfile --extract quaddies-website.zip dist"
+  publish = "dist"
